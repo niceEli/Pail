@@ -1,5 +1,5 @@
 {
-    "version": "0.4.1",
+    "version": "0.4.2",
     "description": "ytm-rs: Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
     "homepage": "https://github.com/grapedjuice/ytm-rs",
     "license": "GPL-3.0-only",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.1/ytm-rs-portable-0.4.1.zip",
-            "hash": "d9037360a31173259c5f64288aeef622b579d9f9fa2dc930a5b1ecdb55d830b2"
+            "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-portable-0.4.2.zip",
+            "hash": "8eca0f4ac69e5043d0b4a45bdd4d66855c3c130afea1d5b8e694d2e0c6d61760"
         },
         "arm64": {
-            "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.1/ytm-rs-portable-0.4.1-arm64.zip",
-            "hash": "d3b592545fed4f77bf592dbce8c392aa07889c4268bfe37c35937dec14717669"
+            "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-portable-0.4.2-arm64.zip",
+            "hash": "eedf959ad577e553e10aeb653990069889fc5d59dac0f5f6e400b0e98c34ae18"
         }
     },
     "persist": "data",
